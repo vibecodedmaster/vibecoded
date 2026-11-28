@@ -1351,6 +1351,135 @@
       "lastUpdated": "2026-02-21T02:31:36.315Z"
     },
     {
+      "full_name": "coko7/latuicon",
+      "url": "https://github.com/coko7/latuicon",
+      "description": "😴 TUI icon picker (emojis / kaomojis / unicode / nerd fonts) ripped from late.sh",
+      "stars": 57,
+      "commits": 49,
+      "contributors": 4,
+      "forks": 5,
+      "open_issues": 1,
+      "license": "MIT License",
+      "topics": [
+        "ai",
+        "cli",
+        "emoji",
+        "emoji-picker",
+        "icon",
+        "icon-picker",
+        "kaomoji",
+        "kaomoji-picker",
+        "late-sh",
+        "latesh",
+        "latuicon",
+        "nerd-fonts",
+        "tui",
+        "unicode",
+        "unicode-picker",
+        "vibe-coded",
+        "vibe-coding"
+      ],
+      "size": 316,
+      "default_branch": "main",
+      "contributorDetails": [
+        {
+          "login": "coko7",
+          "avatar_url": "https://avatars.githubusercontent.com/u/91132775?v=4",
+          "url": "https://github.com/coko7",
+          "created_at": "2021-09-21T12:30:24Z",
+          "followers": 47,
+          "following": 144
+        },
+        {
+          "login": "github-actions[bot]",
+          "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+          "url": "https://github.com/apps/github-actions",
+          "created_at": "2018-07-30T09:30:16Z",
+          "followers": 0,
+          "following": 0
+        },
+        {
+          "login": "orhun",
+          "avatar_url": "https://avatars.githubusercontent.com/u/24392180?v=4",
+          "url": "https://github.com/orhun",
+          "created_at": "2016-12-05T15:47:47Z",
+          "followers": 5566,
+          "following": 599
+        },
+        {
+          "login": "Mjoyufull",
+          "avatar_url": "https://avatars.githubusercontent.com/u/124204122?v=4",
+          "url": "https://github.com/Mjoyufull",
+          "created_at": "2023-02-01T19:53:44Z",
+          "followers": 125,
+          "following": 157
+        }
+      ],
+      "created_at": "2026-06-16T12:31:27Z",
+      "language": "Rust",
+      "languages": {
+        "Rust": 85271,
+        "Nix": 4197,
+        "Shell": 101
+      },
+      "is_archived": false,
+      "owner": {
+        "login": "coko7",
+        "avatar_url": "https://avatars.githubusercontent.com/u/91132775?v=4",
+        "url": "https://github.com/coko7",
+        "created_at": "2021-09-21T12:30:24Z",
+        "followers": 47,
+        "following": 144,
+        "bio": "🐧 tux stan && 🐚 tty nerd && 🦀 rust enthusiast",
+        "public_repos": 98,
+        "is_private": false
+      },
+      "packageManager": {
+        "name": "cargo",
+        "detected_via": "Cargo.toml",
+        "evidence_url": "https://github.com/coko7/latuicon/blob/main/Cargo.toml"
+      },
+      "commitMessageSignals": {
+        "sampleSize": 30,
+        "avgMessageLength": 158,
+        "emDashCount": 0,
+        "enDashCount": 0,
+        "aiMentionCount": 1
+      },
+      "commitSizeSignals": {
+        "sampledCommits": 8,
+        "avgChanges": 85,
+        "medianChanges": 16,
+        "largeCommitCount": 1
+      },
+      "contributorSignals": {
+        "hasClaudeBotContributor": false,
+        "matchedBots": []
+      },
+      "detectionSummary": {
+        "score": 7,
+        "level": "medium",
+        "reasons": [
+          "1 file-based AI signal(s)",
+          "1 commit-message AI signal(s)",
+          "large commits detected"
+        ]
+      },
+      "aiTools": [
+        {
+          "name": "claude",
+          "detected_via": "file",
+          "evidence_url": "https://github.com/coko7/latuicon/blob/main/CLAUDE.md"
+        },
+        {
+          "name": "cursor",
+          "detected_via": "commits",
+          "evidence_url": "https://github.com/coko7/latuicon/commit/3e013e8aa121f470175c3c1757df5fdbbdbc146a"
+        }
+      ],
+      "lastUpdated": "2026-11-28T19:44:51.131Z"
+    },
+    {
       "full_name": "comol/ai_rules_1c",
       "url": "https://github.com/comol/ai_rules_1c",
       "description": "Rules for cursor for vibe coding in 1C",

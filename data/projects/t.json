@@ -1470,6 +1470,153 @@
       "lastUpdated": "2026-02-24T01:54:34.298Z"
     },
     {
+      "full_name": "TsukiAndroid/Tsuki",
+      "url": "https://github.com/TsukiAndroid/Tsuki",
+      "description": "🌙 Android Manga and Light Novel Reader App with 1200+ sources, auto parser detection, Android 6+",
+      "stars": 46,
+      "commits": 1240,
+      "contributors": 7,
+      "forks": 1,
+      "open_issues": 0,
+      "license": "GNU General Public License v3.0",
+      "topics": [
+        "android",
+        "auto-parser-detection",
+        "light-novel-reader",
+        "manga",
+        "manga-app",
+        "mangareader",
+        "manhua",
+        "manhwa",
+        "vibe-coded"
+      ],
+      "size": 19574,
+      "default_branch": "devel",
+      "contributorDetails": [
+        {
+          "login": "Space4414",
+          "avatar_url": "https://avatars.githubusercontent.com/u/149416573?v=4",
+          "url": "https://github.com/Space4414",
+          "created_at": "2023-10-30T16:57:52Z",
+          "followers": 5,
+          "following": 1
+        },
+        {
+          "login": "github-actions[bot]",
+          "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+          "url": "https://github.com/apps/github-actions",
+          "created_at": "2018-07-30T09:30:16Z",
+          "followers": 0,
+          "following": 0
+        },
+        {
+          "login": "replit-agent",
+          "avatar_url": "https://avatars.githubusercontent.com/u/207944715?v=4",
+          "url": "https://github.com/replit-agent",
+          "created_at": "2025-04-16T23:07:50Z",
+          "followers": 797,
+          "following": 0
+        },
+        {
+          "login": "tsuki-bot",
+          "avatar_url": "https://avatars.githubusercontent.com/u/186623662?v=4",
+          "url": "https://github.com/tsuki-bot",
+          "created_at": "2024-10-28T17:53:09Z",
+          "followers": 1,
+          "following": 0
+        },
+        {
+          "login": "AshfinZzz",
+          "avatar_url": "https://avatars.githubusercontent.com/u/306455461?v=4",
+          "url": "https://github.com/AshfinZzz",
+          "created_at": "2026-07-18T10:02:58Z",
+          "followers": 1,
+          "following": 2
+        },
+        {
+          "login": "web-flow",
+          "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+          "url": "https://github.com/web-flow",
+          "created_at": "2016-06-10T22:16:20Z",
+          "followers": 1519,
+          "following": 0
+        },
+        {
+          "login": "flytothehighest",
+          "avatar_url": "https://avatars.githubusercontent.com/u/137701630?v=4",
+          "url": "https://github.com/flytothehighest",
+          "created_at": "2023-06-25T13:15:10Z",
+          "followers": 33,
+          "following": 47
+        }
+      ],
+      "created_at": "2026-04-29T01:08:29Z",
+      "language": "Kotlin",
+      "languages": {
+        "Kotlin": 5161348,
+        "HTML": 139323,
+        "JavaScript": 30512,
+        "Shell": 2523,
+        "Dart": 1716,
+        "Ruby": 761
+      },
+      "is_archived": false,
+      "owner": {
+        "login": "TsukiAndroid",
+        "avatar_url": "https://avatars.githubusercontent.com/u/305804541?v=4",
+        "url": "https://github.com/TsukiAndroid",
+        "created_at": "2026-07-16T10:44:00Z",
+        "followers": 2,
+        "following": 0,
+        "bio": "Open Source Android Manga Reader With Built-in Parsers and Legacy Android Support",
+        "public_repos": 2,
+        "is_private": false
+      },
+      "packageManager": {
+        "name": "npm",
+        "detected_via": "package.json",
+        "evidence_url": "https://github.com/TsukiAndroid/Tsuki/blob/devel/package.json"
+      },
+      "commitMessageSignals": {
+        "sampleSize": 30,
+        "avgMessageLength": 54,
+        "emDashCount": 0,
+        "enDashCount": 0,
+        "aiMentionCount": 0
+      },
+      "commitSizeSignals": {
+        "sampledCommits": 8,
+        "avgChanges": 135,
+        "medianChanges": 22,
+        "largeCommitCount": 2
+      },
+      "contributorSignals": {
+        "hasClaudeBotContributor": false,
+        "matchedBots": []
+      },
+      "detectionSummary": {
+        "score": 9,
+        "level": "high",
+        "reasons": [
+          "2 file-based AI signal(s)",
+          "large commits detected"
+        ]
+      },
+      "aiTools": [
+        {
+          "name": "claude",
+          "detected_via": "file",
+          "evidence_url": "https://github.com/TsukiAndroid/Tsuki/blob/devel/AGENTS.md"
+        },
+        {
+          "name": "copilot",
+          "detected_via": "file",
+          "evidence_url": "https://github.com/TsukiAndroid/Tsuki/blob/devel/.github/copilot-instructions.md"
+        }
+      ],
+      "lastUpdated": "2026-11-28T19:44:57.395Z"
+    },
+    {
       "full_name": "tucktuckg00se/INTERSECT",
       "url": "https://github.com/tucktuckg00se/INTERSECT",
       "description": "A nondestructive, time-stretching, and intersecting sample slicer plugin with independent per-slice parameter control.",

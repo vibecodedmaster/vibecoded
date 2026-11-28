@@ -2,6 +2,95 @@
   "schemaVersion": 1,
   "projects": [
     {
+      "full_name": "raygan/mam-audiofinder",
+      "url": "https://github.com/raygan/mam-audiofinder",
+      "description": "A simple webUI to download audiobooks from MyAnonymouse using qBittorrent, and import them to an Audiobookshelf library",
+      "stars": 86,
+      "commits": 74,
+      "contributors": 1,
+      "forks": 5,
+      "open_issues": 3,
+      "license": null,
+      "topics": [
+        "audiobooks",
+        "audiobookshelf",
+        "bittorrent",
+        "qbittorrent",
+        "vibe-coded"
+      ],
+      "size": 588,
+      "default_branch": "master",
+      "contributorDetails": [
+        {
+          "login": "raygan",
+          "avatar_url": "https://avatars.githubusercontent.com/u/2982111?v=4",
+          "url": "https://github.com/raygan",
+          "created_at": "2012-12-06T16:52:16Z",
+          "followers": 2,
+          "following": 5
+        }
+      ],
+      "created_at": "2025-09-16T05:43:43Z",
+      "language": "Python",
+      "languages": {
+        "Python": 212575,
+        "JavaScript": 39138,
+        "HTML": 15542,
+        "Dockerfile": 383
+      },
+      "is_archived": false,
+      "owner": {
+        "login": "raygan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/2982111?v=4",
+        "url": "https://github.com/raygan",
+        "created_at": "2012-12-06T16:52:16Z",
+        "followers": 2,
+        "following": 5,
+        "bio": null,
+        "public_repos": 11,
+        "is_private": false
+      },
+      "packageManager": {
+        "name": "pip",
+        "detected_via": "requirements.txt",
+        "evidence_url": "https://github.com/raygan/mam-audiofinder/blob/master/requirements.txt"
+      },
+      "commitMessageSignals": {
+        "sampleSize": 30,
+        "avgMessageLength": 428,
+        "emDashCount": 0,
+        "enDashCount": 0,
+        "aiMentionCount": 30
+      },
+      "commitSizeSignals": {
+        "sampledCommits": 8,
+        "avgChanges": 620,
+        "medianChanges": 487,
+        "largeCommitCount": 3
+      },
+      "contributorSignals": {
+        "hasClaudeBotContributor": false,
+        "matchedBots": []
+      },
+      "detectionSummary": {
+        "score": 7,
+        "level": "medium",
+        "reasons": [
+          "1 file-based AI signal(s)",
+          "multiple AI mentions in commit messages",
+          "large commits detected"
+        ]
+      },
+      "aiTools": [
+        {
+          "name": "claude",
+          "detected_via": "file",
+          "evidence_url": "https://github.com/raygan/mam-audiofinder/blob/master/CLAUDE.md"
+        }
+      ],
+      "lastUpdated": "2026-11-28T19:44:19.153Z"
+    },
+    {
       "full_name": "rock3r/spectre",
       "url": "https://github.com/rock3r/spectre",
       "description": "Programmatically drive your real Compose UI on the desktop.",
@@ -931,6 +1020,170 @@
         }
       ],
       "lastUpdated": "2026-03-27T13:15:57.638Z"
+    },
+    {
+      "full_name": "Rolandjg/fableflight",
+      "url": "https://github.com/Rolandjg/fableflight",
+      "description": "vibe coded open world flight sim",
+      "stars": 380,
+      "commits": 561,
+      "contributors": 14,
+      "forks": 90,
+      "open_issues": 12,
+      "license": "MIT License",
+      "topics": null,
+      "size": 256666,
+      "default_branch": "main",
+      "contributorDetails": [
+        {
+          "login": "Rolandjg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/158444566?v=4",
+          "url": "https://github.com/Rolandjg",
+          "created_at": "2024-02-01T07:16:32Z",
+          "followers": 9,
+          "following": 2
+        },
+        {
+          "login": "Aarav2709",
+          "avatar_url": "https://avatars.githubusercontent.com/u/103264776?v=4",
+          "url": "https://github.com/Aarav2709",
+          "created_at": "2022-04-08T13:51:16Z",
+          "followers": 65,
+          "following": 23
+        },
+        {
+          "login": "Danux-Be",
+          "avatar_url": "https://avatars.githubusercontent.com/u/224999551?v=4",
+          "url": "https://github.com/Danux-Be",
+          "created_at": "2025-08-06T12:22:23Z",
+          "followers": 0,
+          "following": 3
+        },
+        {
+          "login": "Atelloblue",
+          "avatar_url": "https://avatars.githubusercontent.com/u/137169870?v=4",
+          "url": "https://github.com/Atelloblue",
+          "created_at": "2023-06-20T10:36:38Z",
+          "followers": 4,
+          "following": 3
+        },
+        {
+          "login": "galatolofederico",
+          "avatar_url": "https://avatars.githubusercontent.com/u/15450580?v=4",
+          "url": "https://github.com/galatolofederico",
+          "created_at": "2015-10-30T16:22:10Z",
+          "followers": 101,
+          "following": 17
+        },
+        {
+          "login": "KJX469",
+          "avatar_url": "https://avatars.githubusercontent.com/u/98626678?v=4",
+          "url": "https://github.com/KJX469",
+          "created_at": "2022-01-29T01:18:57Z",
+          "followers": 0,
+          "following": 0
+        },
+        {
+          "login": "markykim",
+          "avatar_url": "https://avatars.githubusercontent.com/u/144855030?v=4",
+          "url": "https://github.com/markykim",
+          "created_at": "2023-09-12T22:15:20Z",
+          "followers": 1,
+          "following": 21
+        },
+        {
+          "login": "wisekss",
+          "avatar_url": "https://avatars.githubusercontent.com/u/160876690?v=4",
+          "url": "https://github.com/wisekss",
+          "created_at": "2024-02-22T14:26:10Z",
+          "followers": 0,
+          "following": 2
+        },
+        {
+          "login": "MLyte",
+          "avatar_url": "https://avatars.githubusercontent.com/u/20989951?v=4",
+          "url": "https://github.com/MLyte",
+          "created_at": "2016-08-12T11:40:37Z",
+          "followers": 1,
+          "following": 1
+        },
+        {
+          "login": "1800alex",
+          "avatar_url": "https://avatars.githubusercontent.com/u/4698304?v=4",
+          "url": "https://github.com/1800alex",
+          "created_at": "2013-06-14T13:37:47Z",
+          "followers": 4,
+          "following": 0
+        }
+      ],
+      "created_at": "2026-11-13T07:29:18Z",
+      "language": "Rust",
+      "languages": {
+        "Rust": 6545724,
+        "WGSL": 1057358,
+        "Python": 1034984,
+        "HTML": 11724,
+        "Shell": 6361,
+        "Inno Setup": 1904,
+        "Dockerfile": 675
+      },
+      "is_archived": false,
+      "owner": {
+        "login": "Rolandjg",
+        "avatar_url": "https://avatars.githubusercontent.com/u/158444566?v=4",
+        "url": "https://github.com/Rolandjg",
+        "created_at": "2024-02-01T07:16:32Z",
+        "followers": 9,
+        "following": 2,
+        "bio": "Discord: @woogai",
+        "public_repos": 18,
+        "is_private": false
+      },
+      "packageManager": {
+        "name": "cargo",
+        "detected_via": "Cargo.toml",
+        "evidence_url": "https://github.com/Rolandjg/fableflight/blob/main/Cargo.toml"
+      },
+      "commitMessageSignals": {
+        "sampleSize": 30,
+        "avgMessageLength": 250,
+        "emDashCount": 0,
+        "enDashCount": 0,
+        "aiMentionCount": 7
+      },
+      "commitSizeSignals": {
+        "sampledCommits": 8,
+        "avgChanges": 13947,
+        "medianChanges": 5634,
+        "largeCommitCount": 8
+      },
+      "contributorSignals": {
+        "hasClaudeBotContributor": false,
+        "matchedBots": []
+      },
+      "detectionSummary": {
+        "score": 9,
+        "level": "high",
+        "reasons": [
+          "1 file-based AI signal(s)",
+          "1 commit-message AI signal(s)",
+          "multiple AI mentions in commit messages",
+          "large commits detected"
+        ]
+      },
+      "aiTools": [
+        {
+          "name": "claude",
+          "detected_via": "file",
+          "evidence_url": "https://github.com/Rolandjg/fableflight/blob/main/AGENTS.md"
+        },
+        {
+          "name": "cursor",
+          "detected_via": "commits",
+          "evidence_url": "https://github.com/Rolandjg/fableflight/commit/86b370cfb8e032381c220da576e8819c38410a14"
+        }
+      ],
+      "lastUpdated": "2026-11-28T19:44:37.328Z"
     },
     {
       "full_name": "run-llama/vibe-llama",
